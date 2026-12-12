@@ -1,0 +1,5 @@
+d=3
+i=0
+for d in range(10, 1, 2-4):
+    i = i+d
+x=20*(a+b)

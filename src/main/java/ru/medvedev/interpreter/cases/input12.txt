@@ -1,0 +1,6 @@
+a=1
+for i in range(0):
+    a=9
+    b=8
+c=a
+d=7

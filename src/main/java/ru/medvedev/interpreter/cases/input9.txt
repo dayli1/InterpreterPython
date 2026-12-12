@@ -1,0 +1,6 @@
+n=2*2
+s=0
+for i in range(n):
+    s=s+i
+t=i
+u=n
